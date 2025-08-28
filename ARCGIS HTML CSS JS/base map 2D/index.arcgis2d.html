@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ArcGIS Map Selector</title>
+    <link
+      rel="stylesheet"
+      href="https://js.arcgis.com/4.30/esri/themes/light/main.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://js.arcgis.com/4.30/"></script>
+    <script src="main.js"></script>
+  </head>
+  <body>
+    <div class="header">
+      <div class="title">ArcGIS Map Explorer</div>
+      <div class="controls">
+        <div class="control-group">
+          <label for="basemapSelect">Pilih Tipe Peta:</label>
+          <select id="basemapSelect">
+            <option value="streets">Streets - Peta Jalan Standar</option>
+            <option value="streets-navigation-vector">
+              Streets Navigation - Peta Navigasi
+            </option>
+            <option value="streets-night-vector">
+              Streets Night - Peta Jalan Malam
+            </option>
+            <option value="streets-relief-vector">
+              Streets Relief - Jalan + Relief
+            </option>
+            <option value="topo-vector">Topo Vector - Peta Topografi</option>
+            <option value="terrain">Terrain - Peta Medan</option>
+            <option value="dark-gray-vector">Dark Gray - Abu-abu Gelap</option>
+            <option value="light-gray-vector">
+              Light Gray - Abu-abu Terang
+            </option>
+            <option value="satellite">Satellite - Citra Satelit</option>
+            <option value="hybrid">Hybrid - Satelit + Label</option>
+            <option value="oceans">Oceans - Peta Laut</option>
+            <option value="national-geographic">National Geographic</option>
+            <option value="osm-standard">OSM Standard</option>
+            <option value="osm-streets">OSM Streets</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div id="viewDiv">
+      <div class="map-info" id="mapInfo">
+        <strong>Peta Aktif:</strong><br />
+        <span id="currentBasemap">Streets - Peta Jalan Standar</span>
+      </div>
+      <div class="loading" id="loading">
+        <div class="spinner"></div>
+        <div>Memuat peta...</div>
+      </div>
+    </div>
+  </body>
+</html>

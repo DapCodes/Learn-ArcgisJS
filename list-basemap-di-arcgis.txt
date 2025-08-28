@@ -1,0 +1,56 @@
+- 1. Basemap 2D (MapView)
+Beberapa basemap populer:
+
+streets → peta jalan standar.
+
+streets-navigation-vector → peta jalan khusus navigasi.
+
+streets-night-vector → peta jalan versi malam.
+
+streets-relief-vector → jalan + relief medan.
+
+topo-vector → peta topografi (kontur + relief).
+
+terrain → peta medan (hillshade, cocok untuk pegunungan).
+
+dark-gray-vector → peta abu-abu gelap (untuk fokus ke data).
+
+light-gray-vector → peta abu-abu terang.
+
+satellite → citra satelit resolusi tinggi.
+
+hybrid → citra satelit + label jalan.
+
+oceans → peta laut & samudera.
+
+national-geographic → gaya National Geographic.
+
+osm-standard → OpenStreetMap standar.
+
+osm-streets → OpenStreetMap khusus jalan.
+
+
+
+- 2. Basemap 3D (SceneView)
+
+Untuk peta 3D (SceneView), tersedia:
+
+satellite (3D dengan citra satelit).
+
+streets (peta jalan 3D).
+
+terrain (medan 3D dengan elevasi).
+
+oceans (fokus ke wilayah laut 3D).
+
+
+
+- 3. Custom Basemap
+
+Selain bawaan, kamu juga bisa:
+
+Pakai TileLayer atau VectorTileLayer custom.
+
+Integrasi dengan ArcGIS Online basemap gallery.
+
+Pakai basemap dari penyedia lain (misalnya Mapbox, OSM, Google, tapi biasanya butuh tile server / API Key).
